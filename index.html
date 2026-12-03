@@ -62,7 +62,7 @@
                             Dapur Siswa Madani
                         </h1>
                         <p class="text-coklat-200 text-xs sm:text-sm mt-0.5">
-                            Sistem Semakan Kekosongan & Tempahan Penggunaan Dapur Pelajar
+                            Sistem Semakan Kekosongan &amp; Tempahan Penggunaan Dapur Pelajar
                         </p>
                     </div>
                 </div>
@@ -82,7 +82,8 @@
                         <span class="text-coklat-100">Penuh</span>
                     </div>
                     <span class="hidden sm:inline text-coklat-700">|</span>
-                    <button type="button" id="openSheetConfigBtn" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coklat-800 hover:bg-coklat-700 text-emas-400 border border-coklat-600/60 font-semibold transition touch-manipulation">
+                    <button type="button" id="openSheetConfigBtn" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coklat-800 hover:bg-coklat-700 text-emas-400 border border-coklat-600/60 font-semibold transition touch-manipulation cursor-pointer">
+                        <i class="fa-solid fa-lock text-[10px]"></i>
                         <i class="fa-solid fa-table"></i>
                         <span id="sheetStatusText">Pautan Google Sheets</span>
                     </button>
@@ -108,13 +109,13 @@
                     
                     <!-- Kawalan Bulan -->
                     <div class="flex items-center justify-between sm:justify-center gap-2 bg-white px-2 py-1 rounded-xl border border-coklat-200 shadow-sm w-full sm:w-auto">
-                        <button type="button" id="prevMonthBtn" class="p-2 rounded-lg text-coklat-700 hover:bg-coklat-100 hover:text-coklat-900 transition touch-manipulation" aria-label="Bulan Sebelumnya">
+                        <button type="button" id="prevMonthBtn" class="p-2 rounded-lg text-coklat-700 hover:bg-coklat-100 hover:text-coklat-900 transition touch-manipulation cursor-pointer" aria-label="Bulan Sebelumnya">
                             <i class="fa-solid fa-chevron-left text-xs"></i>
                         </button>
                         <span id="currentMonthLabel" class="font-display font-bold text-xs sm:text-sm text-coklat-900 min-w-[115px] sm:min-w-[130px] text-center">
                             Disember 2026
                         </span>
-                        <button type="button" id="nextMonthBtn" class="p-2 rounded-lg text-coklat-700 hover:bg-coklat-100 hover:text-coklat-900 transition touch-manipulation" aria-label="Bulan Seterusnya">
+                        <button type="button" id="nextMonthBtn" class="p-2 rounded-lg text-coklat-700 hover:bg-coklat-100 hover:text-coklat-900 transition touch-manipulation cursor-pointer" aria-label="Bulan Seterusnya">
                             <i class="fa-solid fa-chevron-right text-xs"></i>
                         </button>
                     </div>
@@ -173,7 +174,7 @@
                     <!-- Ringkasan Tarikh & Slot Dipilih -->
                     <div class="p-3 sm:p-3.5 rounded-2xl bg-coklat-50 border border-coklat-200 flex items-center justify-between gap-3">
                         <div class="min-w-0">
-                            <p class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-coklat-600">Tarikh & Slot Dipilih</p>
+                            <p class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-coklat-600">Tarikh &amp; Slot Dipilih</p>
                             <p id="formSummarySlot" class="text-xs sm:text-sm font-bold text-coklat-900 mt-0.5 break-words">Sila pilih slot masa</p>
                         </div>
                         <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-coklat-200/70 flex items-center justify-center text-coklat-800 shrink-0">
@@ -269,14 +270,14 @@
                         </p>
                         <ul class="list-disc list-inside text-coklat-700 space-y-0.5 pl-1 leading-relaxed">
                             <li>Had maksimum <strong>2 tempahan per slot</strong> (maksimum <strong>4 orang</strong> per tempahan).</li>
-                            <li>Pastikan peralatan dibasuh & dapur bersih selepas guna.</li>
+                            <li>Pastikan peralatan dibasuh &amp; dapur bersih selepas guna.</li>
                             <li>Tutup semua suis peralatan elektrik sebelum keluar.</li>
                         </ul>
                     </div>
 
                     <!-- Butang Hantar -->
                     <button type="submit" id="submitBookingBtn"
-                        class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-coklat-800 to-coklat-900 hover:from-coklat-900 hover:to-coklat-950 text-white font-display font-bold text-sm shadow-md hover:shadow-lg transform active:scale-[0.99] transition flex items-center justify-center gap-2 touch-manipulation">
+                        class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-coklat-800 to-coklat-900 hover:from-coklat-900 hover:to-coklat-950 text-white font-display font-bold text-sm shadow-md hover:shadow-lg transform active:scale-[0.99] transition flex items-center justify-center gap-2 touch-manipulation cursor-pointer">
                         <i class="fa-solid fa-paper-plane text-emas-400"></i>
                         <span id="submitBtnLabel">Sahkan Tempahan Dapur</span>
                     </button>
@@ -302,7 +303,7 @@
                 <table class="w-full text-left border-collapse">
                     <thead>
                         <tr class="bg-coklat-50 text-coklat-700 text-xs uppercase tracking-wider border-b border-coklat-200">
-                            <th class="py-3 px-6 font-bold">Tarikh & Slot</th>
+                            <th class="py-3 px-6 font-bold">Tarikh &amp; Slot</th>
                             <th class="py-3 px-6 font-bold">Nama Penuh</th>
                             <th class="py-3 px-6 font-bold">No. Matrik</th>
                             <th class="py-3 px-6 font-bold">Fakulti</th>
@@ -319,7 +320,7 @@
     <!-- Footer -->
     <footer class="bg-coklat-900 text-coklat-300 py-5 sm:py-6 mt-8 sm:mt-12 border-t border-coklat-800 w-full">
         <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-center sm:text-left">
-            <p>&copy; 2026 Dapur Siswa Madani • Kompleks Islam Tuanku Muhriz. Hak Cipta Terpelihara.</p>
+            <p>&copy; 2026 Dapur Siswa Madani &bull; Kompleks Islam Tuanku Muhriz. Hak Cipta Terpelihara.</p>
             <p class="text-coklat-400">Kebersihan Dapur Tanggungjawab Bersama</p>
         </div>
     </footer>
@@ -334,9 +335,40 @@
             <p id="modalMessage" class="text-xs sm:text-sm text-coklat-700 text-center mt-2 leading-relaxed"></p>
             <div id="modalReceiptBox" class="hidden mt-4 p-3.5 sm:p-4 rounded-2xl bg-coklat-50 border border-coklat-200 text-xs space-y-1.5 text-coklat-800"></div>
             <button type="button" id="closeModalBtn"
-                class="mt-5 sm:mt-6 w-full py-3 rounded-xl bg-coklat-800 hover:bg-coklat-900 text-white font-display font-bold text-sm transition shadow touch-manipulation">
+                class="mt-5 sm:mt-6 w-full py-3 rounded-xl bg-coklat-800 hover:bg-coklat-900 text-white font-display font-bold text-sm transition shadow touch-manipulation cursor-pointer">
                 Tutup
             </button>
+        </div>
+    </div>
+
+    <!-- Modal Kata Laluan Admin -->
+    <div id="adminPasswordModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-coklat-950/75 backdrop-blur-sm p-4 transition-opacity">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-5 sm:p-6 shadow-2xl border border-coklat-200 transform scale-95 opacity-0 transition-all duration-200" id="adminPasswordCard">
+            <div class="w-12 h-12 rounded-2xl bg-coklat-100 text-coklat-800 flex items-center justify-center mx-auto mb-3 border border-coklat-200">
+                <i class="fa-solid fa-lock text-xl text-emas-600"></i>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-extrabold text-center text-coklat-900">Akses Pentadbir (Admin)</h3>
+            <p class="text-xs text-coklat-600 text-center mt-1">Masukkan kata laluan admin untuk membuka tetapan Google Sheets.</p>
+            <form id="adminPasswordForm" class="mt-4 space-y-3" novalidate>
+                <div>
+                    <input type="password" id="adminPasswordInput" autocomplete="current-password" placeholder="Kata laluan admin"
+                        class="w-full px-3.5 py-2.5 rounded-xl border border-coklat-300 bg-coklat-50/50 text-coklat-950 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-coklat-700 focus:border-coklat-700 transition">
+                    <p id="adminPasswordError" class="hidden text-[11px] font-semibold text-rose-600 mt-1.5 flex items-center gap-1">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span>Kata laluan tidak sah. Sila cuba lagi.</span>
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 pt-1">
+                    <button type="button" id="cancelAdminPasswordBtn"
+                        class="w-1/2 py-2.5 rounded-xl bg-coklat-100 hover:bg-coklat-200 text-coklat-800 font-display font-bold text-xs sm:text-sm transition cursor-pointer touch-manipulation">
+                        Batal
+                    </button>
+                    <button type="submit"
+                        class="w-1/2 py-2.5 rounded-xl bg-coklat-800 hover:bg-coklat-900 text-emas-400 font-display font-bold text-xs sm:text-sm transition shadow cursor-pointer touch-manipulation">
+                        Sahkan
+                    </button>
+                </div>
+            </form>
         </div>
     </div>
 
@@ -353,7 +385,7 @@
                         <p class="text-xs text-coklat-600">Simpan dan semak tempahan pelajar terus dari Google Sheets</p>
                     </div>
                 </div>
-                <button type="button" id="closeSheetConfigBtn" class="p-2 rounded-xl text-coklat-500 hover:bg-coklat-100 hover:text-coklat-900 transition">
+                <button type="button" id="closeSheetConfigBtn" class="p-2 rounded-xl text-coklat-500 hover:bg-coklat-100 hover:text-coklat-900 transition cursor-pointer">
                     <i class="fa-solid fa-xmark text-lg"></i>
                 </button>
             </div>
@@ -367,13 +399,13 @@
                     <input type="url" id="appsScriptUrlInput" placeholder="https://script.google.com/macros/s/AKfycb.../exec"
                         class="w-full px-3.5 py-2.5 rounded-xl border border-coklat-300 bg-white text-coklat-950 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-coklat-700">
                     <div class="flex flex-wrap gap-2 pt-1">
-                        <button type="button" id="saveSheetUrlBtn" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm transition touch-manipulation">
+                        <button type="button" id="saveSheetUrlBtn" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm transition touch-manipulation cursor-pointer">
                             <i class="fa-solid fa-link mr-1"></i> Simpan &amp; Sambung
                         </button>
-                        <button type="button" id="copyFullBoundHtmlBtn" class="px-4 py-2 rounded-xl bg-coklat-800 hover:bg-coklat-900 text-emas-400 font-bold text-xs shadow-sm transition touch-manipulation">
+                        <button type="button" id="copyFullBoundHtmlBtn" class="px-4 py-2 rounded-xl bg-coklat-800 hover:bg-coklat-900 text-emas-400 font-bold text-xs shadow-sm transition touch-manipulation cursor-pointer">
                             <i class="fa-solid fa-code mr-1"></i> <span id="copyFullHtmlText">Salin Kod Lengkap (Siap Pautan)</span>
                         </button>
-                        <button type="button" id="disconnectSheetBtn" class="px-3.5 py-2 rounded-xl bg-white hover:bg-rose-50 text-rose-700 border border-rose-200 font-semibold text-xs transition touch-manipulation">
+                        <button type="button" id="disconnectSheetBtn" class="px-3.5 py-2 rounded-xl bg-white hover:bg-rose-50 text-rose-700 border border-rose-200 font-semibold text-xs transition touch-manipulation cursor-pointer">
                             Putuskan Pautan
                         </button>
                     </div>
@@ -387,7 +419,7 @@
                     <h4 class="font-display font-bold text-coklat-900">Cara Pautkan dengan Google Sheets (3 Langkah Mudah):</h4>
                     <ol class="list-decimal list-inside space-y-1.5 text-xs text-coklat-700 leading-relaxed">
                         <li>Buka <strong>Google Sheets</strong> baharu, klik menu <strong>Extensions &gt; Apps Script</strong>.</li>
-                        <li>Padam kod asal, tampal kod skrip `Code.gs` di bawah, dan klik ikon <strong>Save</strong>.</li>
+                        <li>Padam kod asal, tampal kod skrip <code class="bg-coklat-100 px-1 rounded">Code.gs</code> di bawah, dan klik ikon <strong>Save</strong>.</li>
                         <li>Klik <strong>Deploy &gt; New deployment &gt; Web app</strong>. Setkan <em>Execute as:</em> <strong>Me</strong> dan <em>Who has access:</em> <strong>Anyone</strong>, kemudian salin <strong>Web app URL</strong> ke ruangan di atas.</li>
                     </ol>
                 </div>
@@ -395,8 +427,8 @@
                 <!-- Kotak Kod Apps Script -->
                 <div class="space-y-1.5">
                     <div class="flex items-center justify-between">
-                        <span class="text-xs font-bold text-coklat-900">Kod Google Apps Script (`Code.gs`):</span>
-                        <button type="button" id="copyScriptBtn" class="px-2.5 py-1 rounded-lg bg-coklat-800 hover:bg-coklat-900 text-white text-[11px] font-semibold transition flex items-center gap-1 touch-manipulation">
+                        <span class="text-xs font-bold text-coklat-900">Kod Google Apps Script (<code class="bg-coklat-100 px-1 rounded">Code.gs</code>):</span>
+                        <button type="button" id="copyScriptBtn" class="px-2.5 py-1 rounded-lg bg-coklat-800 hover:bg-coklat-900 text-white text-[11px] font-semibold transition flex items-center gap-1 touch-manipulation cursor-pointer">
                             <i class="fa-regular fa-copy"></i> <span id="copyBtnText">Salin Kod</span>
                         </button>
                     </div>
@@ -535,6 +567,7 @@ function outputResponse(obj, callback) {
         document.addEventListener('DOMContentLoaded', async () => {
             const MAX_BOOKINGS_PER_SLOT = 2;
             const MAX_PAX_PER_BOOKING = 4;
+            const ADMIN_ACCESS_PASSWORD = 'sds26';
 
             const TIME_SLOTS = [
                 { id: 'slot_1', label: '10.00 am - 11.30 am', session: 'Sesi 1' },
@@ -561,7 +594,6 @@ function outputResponse(obj, callback) {
             const STORAGE_BOOKINGS_KEY = 'dapur_madani_bookings_cache';
             const memoryStore = {};
 
-            // Storan IndexedDB sebagai sandaran kekal merentasi refresh iframe
             function idbGet(key) {
                 return new Promise((resolve) => {
                     try {
@@ -738,8 +770,14 @@ function outputResponse(obj, callback) {
             const bookingsMobileList = document.getElementById('bookingsMobileList');
             const totalBookingsCount = document.getElementById('totalBookingsCount');
 
-            // Elemen Konfigurasi Google Sheets
+            // Elemen Konfigurasi Google Sheets & Kata Laluan Admin
             const openSheetConfigBtn = document.getElementById('openSheetConfigBtn');
+            const adminPasswordModal = document.getElementById('adminPasswordModal');
+            const adminPasswordCard = document.getElementById('adminPasswordCard');
+            const adminPasswordForm = document.getElementById('adminPasswordForm');
+            const adminPasswordInput = document.getElementById('adminPasswordInput');
+            const adminPasswordError = document.getElementById('adminPasswordError');
+            const cancelAdminPasswordBtn = document.getElementById('cancelAdminPasswordBtn');
             const sheetConfigModal = document.getElementById('sheetConfigModal');
             const closeSheetConfigBtn = document.getElementById('closeSheetConfigBtn');
             const appsScriptUrlInput = document.getElementById('appsScriptUrlInput');
@@ -873,17 +911,17 @@ function outputResponse(obj, callback) {
                         slotBtn.className = 'p-3 sm:p-3.5 rounded-2xl border border-rose-200 bg-rose-50/70 text-left flex items-center justify-between gap-2 opacity-85 cursor-not-allowed';
                         slotBtn.innerHTML = `
                             <div class="min-w-0">
-                                <span class="text-[10px] font-bold uppercase tracking-wider text-rose-600 block">${slot.session} • 2/2 Penuh</span>
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-rose-600 block">${slot.session} &bull; 2/2 Penuh</span>
                                 <span class="text-xs sm:text-sm font-bold text-coklat-900 line-through block truncate">${slot.label}</span>
                                 <span class="text-[11px] text-rose-700 mt-0.5 block truncate">${matricList}</span>
                             </div>
                             <span class="px-2 py-1 rounded-lg bg-rose-200/80 text-rose-800 text-[10px] sm:text-[11px] font-bold shrink-0">Penuh</span>
                         `;
                     } else if (isSelected) {
-                        slotBtn.className = 'p-3 sm:p-3.5 rounded-2xl border-2 border-coklat-800 bg-coklat-800 text-white text-left flex items-center justify-between gap-2 shadow-md transition-all touch-manipulation';
+                        slotBtn.className = 'p-3 sm:p-3.5 rounded-2xl border-2 border-coklat-800 bg-coklat-800 text-white text-left flex items-center justify-between gap-2 shadow-md transition-all touch-manipulation cursor-pointer';
                         slotBtn.innerHTML = `
                             <div class="min-w-0">
-                                <span class="text-[10px] font-bold uppercase tracking-wider text-emas-400 block">${slot.session} • Baki ${remainingSlotBookings}/${MAX_BOOKINGS_PER_SLOT}</span>
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-emas-400 block">${slot.session} &bull; Baki ${remainingSlotBookings}/${MAX_BOOKINGS_PER_SLOT}</span>
                                 <span class="text-xs sm:text-sm font-bold text-white block truncate">${slot.label}</span>
                                 <span class="text-[11px] text-coklat-200 mt-0.5 block">Slot Dipilih (Maks 4 org)</span>
                             </div>
@@ -896,9 +934,9 @@ function outputResponse(obj, callback) {
                         slotBtn.className = 'p-3 sm:p-3.5 rounded-2xl border border-amber-300 bg-amber-50/60 hover:bg-amber-100/70 hover:border-coklat-500 text-left flex items-center justify-between gap-2 transition-all cursor-pointer touch-manipulation';
                         slotBtn.innerHTML = `
                             <div class="min-w-0">
-                                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-700 block">${slot.session} • Baki 1/2 Tempahan</span>
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-700 block">${slot.session} &bull; Baki 1/2 Tempahan</span>
                                 <span class="text-xs sm:text-sm font-bold text-coklat-900 block truncate">${slot.label}</span>
-                                <span class="text-[11px] text-coklat-700 mt-0.5 block truncate">1 ditempah (${existingBooking.matricNo} • ${existingBooking.pax} org)</span>
+                                <span class="text-[11px] text-coklat-700 mt-0.5 block truncate">1 ditempah (${existingBooking.matricNo} &bull; ${existingBooking.pax} org)</span>
                             </div>
                             <span class="px-2 py-1 rounded-lg bg-amber-200/80 text-amber-900 text-[10px] sm:text-[11px] font-bold shrink-0">1 Kosong</span>
                         `;
@@ -906,7 +944,7 @@ function outputResponse(obj, callback) {
                         slotBtn.className = 'p-3 sm:p-3.5 rounded-2xl border border-coklat-200 bg-coklat-50/50 hover:bg-coklat-100 hover:border-coklat-500 text-left flex items-center justify-between gap-2 transition-all cursor-pointer touch-manipulation';
                         slotBtn.innerHTML = `
                             <div class="min-w-0">
-                                <span class="text-[10px] font-bold uppercase tracking-wider text-coklat-600 block">${slot.session} • Baki 2/2 Tempahan</span>
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-coklat-600 block">${slot.session} &bull; Baki 2/2 Tempahan</span>
                                 <span class="text-xs sm:text-sm font-bold text-coklat-900 block truncate">${slot.label}</span>
                                 <span class="text-[11px] text-emerald-700 font-medium mt-0.5 block">2 kuota kosong (Maks 4 org)</span>
                             </div>
@@ -976,7 +1014,7 @@ function outputResponse(obj, callback) {
                         <div class="flex items-start justify-between gap-2">
                             <div>
                                 <div class="font-bold text-sm text-coklat-900">${item.fullName}</div>
-                                <div class="font-mono text-xs font-semibold text-coklat-600">Matrik: ${item.matricNo} • <span class="text-coklat-800 font-sans font-bold">${item.pax || 1} Orang</span></div>
+                                <div class="font-mono text-xs font-semibold text-coklat-600">Matrik: ${item.matricNo} &bull; <span class="text-coklat-800 font-sans font-bold">${item.pax || 1} Orang</span></div>
                             </div>
                             <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800 shrink-0">
                                 <i class="fa-solid fa-check text-[9px]"></i> Disahkan
@@ -985,7 +1023,7 @@ function outputResponse(obj, callback) {
                         <div class="text-xs text-coklat-700 bg-coklat-50 p-2.5 rounded-xl border border-coklat-100 space-y-1">
                             <div class="flex items-center gap-1.5 font-semibold text-coklat-900">
                                 <i class="fa-regular fa-calendar text-coklat-600"></i>
-                                <span>${formatFriendlyDate(item.date)} • ${slotObj ? slotObj.label : (item.slotLabel || '-')}</span>
+                                <span>${formatFriendlyDate(item.date)} &bull; ${slotObj ? slotObj.label : (item.slotLabel || '-')}</span>
                             </div>
                             <div class="flex items-start gap-1.5 text-coklat-600">
                                 <i class="fa-solid fa-building-columns mt-0.5 shrink-0"></i>
@@ -1050,7 +1088,6 @@ function outputResponse(obj, callback) {
                 }
             }
 
-            // Kaedah JSONP sebagai sandaran jika fetch standard disekat oleh polisi CORS/iframe
             function fetchJsonpFromSheet(url) {
                 return new Promise((resolve, reject) => {
                     const callbackName = 'dapurSheetCb_' + Date.now() + '_' + Math.floor(Math.random() * 100000);
@@ -1160,6 +1197,47 @@ function outputResponse(obj, callback) {
                 }
             });
 
+            function openAdminPasswordModal() {
+                adminPasswordError.classList.add('hidden');
+                adminPasswordInput.value = '';
+                adminPasswordModal.classList.remove('hidden');
+                adminPasswordModal.classList.add('flex');
+                setTimeout(() => {
+                    adminPasswordCard.classList.remove('scale-95', 'opacity-0');
+                    adminPasswordCard.classList.add('scale-100', 'opacity-100');
+                    adminPasswordInput.focus();
+                }, 10);
+            }
+
+            function closeAdminPasswordModal() {
+                adminPasswordCard.classList.remove('scale-100', 'opacity-100');
+                adminPasswordCard.classList.add('scale-95', 'opacity-0');
+                setTimeout(() => {
+                    adminPasswordModal.classList.add('hidden');
+                    adminPasswordModal.classList.remove('flex');
+                }, 150);
+            }
+
+            adminPasswordForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (adminPasswordInput.value === ADMIN_ACCESS_PASSWORD) {
+                    adminPasswordError.classList.add('hidden');
+                    closeAdminPasswordModal();
+                    setTimeout(() => {
+                        openSheetModal();
+                    }, 160);
+                } else {
+                    adminPasswordError.classList.remove('hidden');
+                    adminPasswordInput.focus();
+                    adminPasswordInput.select();
+                }
+            });
+
+            cancelAdminPasswordBtn.addEventListener('click', closeAdminPasswordModal);
+            adminPasswordModal.addEventListener('click', (e) => {
+                if (e.target === adminPasswordModal) closeAdminPasswordModal();
+            });
+
             function openSheetModal() {
                 appsScriptUrlInput.value = googleScriptUrl;
                 sheetConfigModal.classList.remove('hidden');
@@ -1171,7 +1249,7 @@ function outputResponse(obj, callback) {
                 sheetConfigModal.classList.remove('flex');
             }
 
-            openSheetConfigBtn.addEventListener('click', openSheetModal);
+            openSheetConfigBtn.addEventListener('click', openAdminPasswordModal);
             closeSheetConfigBtn.addEventListener('click', closeSheetModal);
             sheetConfigModal.addEventListener('click', (e) => {
                 if (e.target === sheetConfigModal) closeSheetModal();
